@@ -1,0 +1,57 @@
+
+[
+  {
+    "id": 1,
+    "title": "Getting Started with React",
+    "category": "Technology",
+    "author": "Shravani",
+    "date": "December 10, 2026",
+    "description": "Learn React fundamentals and build your first interactive website.",
+    "image": "https://images.unsplash.com/photo-1633356122544-f134324a6cee?w=600&auto=format&fit=crop"
+  },
+  {
+    "id": 2,
+    "title": "10 Web Design Tips",
+    "category": "Design",
+    "author": "Priya",
+    "date": "December 11, 2026",
+    "description": "Discover simple design tips to create beautiful and user-friendly websites.",
+    "image": "https://images.unsplash.com/photo-1547658719-da2b51169166?w=600&auto=format&fit=crop"
+  },
+  {
+    "id": 3,
+    "title": "JavaScript for Beginners",
+    "category": "Programming",
+    "author": "Rahul",
+    "date": "December 12, 2026",
+    "description": "Understand JavaScript basics and learn how to make websites interactive.",
+    "image": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=600&auto=format&fit=crop"
+  },
+  {
+    "id": 4,
+    "title": "Why Learn UI/UX Design?",
+    "category": "Design",
+    "author": "Sneha",
+    "date": "December 12, 2026",
+    "description": "Explore user experience and learn how to design better digital products.",
+    "image": "https://images.unsplash.com/photo-1561070791-2526d30994b5?w=600&auto=format&fit=crop"
+  },
+  {
+    "id": 5,
+    "title": "Introduction to Node.js",
+    "category": "Technology",
+    "author": "Amit",
+    "date": "December 12, 2026",
+    "description": "Learn how Node.js helps developers build server-side applications.",
+    "image": "https://images.unsplash.com/photo-1627398242454-45a1465c2479?w=600&auto=format&fit=crop"
+  },
+  {
+    "id": 6,
+    "title": "Python Programming Basics",
+    "category": "Programming",
+    "author": "Neha",
+    "date": "December 12, 2026",
+    "description": "Start your programming journey with Python fundamentals.",
+    "image": "https://images.unsplash.com/photo-1526379095098-d400fd0bf935?w=600&auto=format&fit=crop"
+  }
+]
