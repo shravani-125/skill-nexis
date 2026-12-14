@@ -1,0 +1,164 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6fb;
+  color: #263248;
+  padding: 30px 16px;
+}
+
+#root {
+  max-width: 1000px;
+  margin: auto;
+  background: white;
+  min-height: 100vh;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 5px 25px rgba(0,0,0,0.08);
+}
+
+header {
+  background: #243b53;
+  color: white;
+  padding: 25px;
+  text-align: center;
+}
+
+header h2 {
+  margin-bottom: 15px;
+  font-size: 26px;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #a8dadc;
+}
+
+h1 {
+  text-align: center;
+  margin: 30px 0;
+  color: #243b53;
+}
+
+.card {
+  background: #f8fafc;
+  border: 1px solid #dce4ed;
+  padding: 20px;
+  margin: 15px auto;
+  width: 85%;
+  border-radius: 12px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.card h2 {
+  color: #315b7d;
+  margin-bottom: 10px;
+}
+
+.card p {
+  margin: 7px;
+}
+
+h2, h3 {
+  text-align: center;
+  margin: 20px 0;
+}
+
+button {
+  background: #315b7d;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 7px;
+  cursor: pointer;
+  margin: 8px;
+  font-size: 15px;
+}
+
+button:hover {
+  background: #243b53;
+}
+
+.form-container {
+  width: 85%;
+  max-width: 500px;
+  margin: 35px auto;
+  padding: 25px;
+  background: #f8fafc;
+  border: 1px solid #dce4ed;
+  border-radius: 12px;
+}
+
+.form-container h2 {
+  color: #243b53;
+}
+
+.form-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.form-container label {
+  font-weight: bold;
+}
+
+.form-container input {
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  font-size: 15px;
+}
+
+.form-container input:focus {
+  outline: 2px solid #315b7d;
+}
+
+.form-container button {
+  width: 100%;
+  margin: 8px 0;
+}
+
+footer {
+  background: #243b53;
+  color: white;
+  padding: 20px;
+  text-align: center;
+  margin-top: 30px;
+}
+
+@media (max-width: 600px) {
+  body {
+    padding: 10px;
+  }
+
+  .card, .form-container {
+    width: 92%;
+  }
+
+  nav {
+    gap: 15px;
+  }
+}

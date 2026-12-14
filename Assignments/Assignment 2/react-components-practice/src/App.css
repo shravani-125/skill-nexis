@@ -1,0 +1,62 @@
+
+/* Main Button Section */
+
+.button-section {
+  text-align: center;
+  padding: 15px 0;
+}
+
+.button-section h2 {
+  color: #243b53;
+  margin-bottom: 15px;
+}
+
+.button-section h3 {
+  color: #315b7d;
+  margin-bottom: 15px;
+}
+
+/* Center Buttons */
+
+.button-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  margin: 15px auto;
+}
+
+/* Button Styling */
+
+.button-container button {
+  min-width: 100px;
+  padding: 12px 20px;
+  background: #315b7d;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.button-container button:hover {
+  background: #243b53;
+}
+
+/* Student Container */
+
+.student-container {
+  width: 100%;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 600px) {
+  .button-container {
+    gap: 10px;
+  }
+
+  .button-container button {
+    min-width: 90px;
+  }
+}
