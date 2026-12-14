@@ -1,0 +1,38 @@
+
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "services": {
+    "portfolio": {
+      "root": "Assignments/Assignment 1/my portfolio",
+      "framework": null
+    },
+    "react-components-practice": {
+      "root": "Assignments/Assignment 2/react-components-practice",
+      "framework": "vite"
+    },
+    "react-blog-ui": {
+      "root": "mini project/react-blog-ui",
+      "framework": "vite"
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/assignment-2/(.*)",
+      "destination": {
+        "service": "react-components-practice"
+      }
+    },
+    {
+      "source": "/mini-project/(.*)",
+      "destination": {
+        "service": "react-blog-ui"
+      }
+    },
+    {
+      "source": "/(.*)",
+      "destination": {
+        "service": "portfolio"
+      }
+    }
+  ]
+}
